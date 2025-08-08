@@ -1,0 +1,140 @@
+/* Enter your custom styles here */
+
+.headerBox {
+
+    background-color: rgba(128, 128, 128, 0.249); /* Deep blue */
+
+    color: 
+white;
+
+    padding: 
+10px;
+
+}
+
+
+
+.inputBox {
+
+    background-color: 
+#f4f4f4;
+
+    padding: 
+10px;
+
+}
+
+
+
+sapMFeedListItem {
+
+    border-radius: 
+16px;
+
+    margin: 
+10px;
+
+}
+
+
+
+sapMFeedListItem[sender="User"] {
+
+    background-color: 
+#E3F2FD; /* Light blue for user messages */
+
+    text-align: 
+right;
+
+}
+
+
+
+sapMFeedListItem[sender="Bot"] {
+
+    background-color: 
+#f1f0f0; /* Light grey for bot messages */
+
+    text-align: 
+left;
+
+}
+
+.inputBox {
+
+    background-color: 
+#f4f4f4;
+
+    padding: 
+10px;
+
+    width: 
+100%; /* Make sure the HBox spans the full width */
+
+}
+
+
+
+sapMInput {
+
+    padding-right: 
+10px; /* Add some space between input and button */
+
+}
+
+/* Align user messages to the right */
+
+.userMessage {
+
+    text-align: 
+right;
+
+}
+
+
+
+/* Align bot messages to the left */
+
+.botMessage {
+
+    text-align: 
+left;
+
+}
+
+
+
+/* Optional: Add margins or padding for better spacing */
+
+.userMessage, 
+.botMessage {
+
+    margin: 
+10px;
+
+}
+
+/* Optional: Add margins or padding for better spacing */
+
+.chatContainer {
+
+    padding: 
+10px;
+
+}
+
+
+
+.chatList {
+
+    margin-bottom: 
+20px; /* Space between chat messages */
+
+}
+
+.customIconMargin {
+
+    margin-left: 
+10px; /* Adjust the margin as needed */
+
+}

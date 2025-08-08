@@ -1,0 +1,24 @@
+<mvc:View controllerName="com.tco.chatbot.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="false"
+    xmlns="sap.m">
+    <Page id="page"  >
+        <content>
+        <VBox id="_IDGenVBox1" fitContainer="true" height="800px">
+            <!-- Header for the Chatbot -->
+            <HBox id="_IDGenHBox" class="headerBox" justifyContent="Center" alignItems="Center" height="50px">
+                <Title id="_IDGenTitle" text="Chatbot" level="H2"/>
+            </HBox>
+
+            <!-- Scrollable Chat Area -->
+            <ScrollContainer id="chatContainer" width="100%" height="600px" vertical="true" focusable="true">
+                <VBox id="chatBox" >
+                    <!-- Messages will be added here -->
+                </VBox>
+            </ScrollContainer>  
+            <ScrollContainer id="idChatInput" >   
+                    <TextArea id="userInput" width="100%" height="100px" placeholder="Type your message..." />
+            </ScrollContainer>
+        </VBox>
+        </content>
+    </Page>
+</mvc:View>
